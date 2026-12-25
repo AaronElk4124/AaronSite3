@@ -6,9 +6,9 @@ const education = [
   {
     school: "Johns Hopkins University",
     degree: "Master of Science, Computer Science",
-    period: "Fall 2025 – Present",
+    period: "Fall 2025 – May 2027 (expected)",
     location: "Baltimore, MD",
-    details: [],
+    details: ["Specializing in artificial intelligence"],
     highlight: "In Progress",
   },
   {
@@ -20,6 +20,7 @@ const education = [
       "Concentration in Smart Systems",
       "GPA: 4.0 / 4.0",
       "Phi Kappa Phi Honor Society Member",
+      "CSE 331 (Data Structures & Algorithms) Teaching Assistant",
     ],
     highlight: "GPA 4.0",
   },

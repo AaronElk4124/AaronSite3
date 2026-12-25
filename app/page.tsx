@@ -6,6 +6,7 @@ import { Education } from '@/components/sections/Education'
 import { Projects } from '@/components/sections/Projects'
 import { Skills } from '@/components/sections/Skills'
 import { Footer } from '@/components/sections/Footer'
+import { ChatWidget } from '@/components/ChatWidget'
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
         <Skills />
       </main>
       <Footer />
+      <ChatWidget />
     </>
   )
 }

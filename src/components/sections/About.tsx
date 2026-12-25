@@ -7,13 +7,24 @@ import {
 
 const currently = [
   {
-    label: "Shipping",
+    label: "Leading",
     value:
-      "New systems from scratch, shipped fast — the kind of work where the spec doesn't exist yet",
+      "A 3-developer migration of 12M+ customer accounts from Okta to FusionAuth",
+  },
+  {
+    label: "Building",
+    value:
+      "AI agents that diagnose production issues and turn requests into scoped, human-reviewed work",
   },
   {
     label: "Studying",
-    value: "MS Computer Science at Johns Hopkins with a specialization in AI",
+    value:
+      "MS Computer Science at Johns Hopkins with a specialization in AI, finishing May 2027",
+  },
+  {
+    label: "Side project",
+    value:
+      "PolyBot — an autonomous weather prediction-market trader, built by AI coding agents I directed and audited",
   },
   {
     label: "Thinking about",
@@ -48,20 +59,27 @@ export function About() {
                 and what it would take to make it meaningfully better.
               </p>
               <p>
-                I've owned features end to end: React and TypeScript on the
-                front, C# on the back, Azure Functions for the async work. I've
-                set up pipelines, written the tests, and pushed back in code
-                review when something was more complicated than it needed to be.
+                At Little Caesars I've owned systems end to end: checkout
+                pricing, a loyalty program for nearly 10M members, and the
+                coupon platform behind our promotions. That work runs on React
+                and TypeScript, C# .NET, and SQL Server, all on Azure. I've also
+                automated our releases, run the A/B tests, and pushed back in
+                code review when something was more complicated than it needed
+                to be.
+              </p>
+              <p>
+                More and more, the work is putting AI where it actually saves
+                people time: an agent that reads our production logs each
+                morning and points at the likely culprit, and a pipeline that
+                turns marketing requests into work items a developer can trust.
+                The hard part isn't the model. It's designing the guardrails
+                and the review loop around it.
               </p>
               <p>
                 Teaching data structures at MSU taught me how to explain hard
-                things clearly. That turns out to be one of the most useful
-                skills I have.
-              </p>
-              <p>
-                I'm at Johns Hopkins now because I want to go deeper — on the
-                theory, on the systems, and especially on understanding what AI
-                models actually change about how software gets built.
+                things clearly, and I'm at Johns Hopkins now to go deeper on the
+                theory, the systems, and what AI models actually change about
+                how software gets built.
               </p>
             </div>
           </div>

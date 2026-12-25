@@ -11,6 +11,7 @@ const links = [
   { label: 'Experience', href: '#experience' },
   { label: 'Education', href: '#education' },
   { label: 'Projects', href: '#projects' },
+  { label: 'Tools', href: '/tools/review' },
 ]
 
 export function Nav() {

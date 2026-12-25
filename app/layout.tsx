@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: '%s | Aaron Elkin',
   },
   description:
-    'Software Engineer at Little Caesar\'s and MS CS student at Johns Hopkins. Full-stack engineer specializing in React, TypeScript, C#, and cloud-native systems.',
+    'Software Engineer II at Little Caesars and MS CS student at Johns Hopkins. Full-stack engineer building with C# .NET, React, TypeScript, SQL Server, Azure, and AI agents.',
   keywords: [
     'Aaron Elkin',
     'software engineer',
@@ -20,6 +20,10 @@ export const metadata: Metadata = {
     'React',
     'TypeScript',
     'Next.js',
+    'C#',
+    '.NET',
+    'Azure',
+    'AI agents',
     'Johns Hopkins',
     'Michigan State University',
   ],
@@ -32,13 +36,13 @@ export const metadata: Metadata = {
     siteName: 'Aaron Elkin',
     title: 'Aaron Elkin — Software Engineer',
     description:
-      'Software Engineer at Little Caesar\'s and MS CS student at Johns Hopkins. Full-stack engineer specializing in React, TypeScript, C#, and cloud-native systems.',
+      'Software Engineer II at Little Caesars and MS CS student at Johns Hopkins. Full-stack engineer building with C# .NET, React, TypeScript, SQL Server, Azure, and AI agents.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Aaron Elkin — Software Engineer',
     description:
-      'Software Engineer at Little Caesar\'s and MS CS student at Johns Hopkins.',
+      'Software Engineer II at Little Caesars and MS CS student at Johns Hopkins.',
     creator: '@aaronelkin',
   },
   robots: {

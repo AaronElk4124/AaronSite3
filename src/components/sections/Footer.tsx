@@ -13,7 +13,7 @@ export function Footer() {
           <div>
             <p className="font-bold text-lg text-foreground">Aaron Elkin</p>
             <p className="text-sm text-muted-foreground mt-1">
-              Software Engineer · MS CS @ JHU
+              Software Engineer II · MS CS @ JHU
             </p>
           </div>
 

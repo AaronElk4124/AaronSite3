@@ -5,17 +5,45 @@ const skillGroups = [
   {
     id: 'languages',
     label: 'Languages',
-    skills: ['TypeScript', 'JavaScript', 'Python', 'C#', 'C++', 'C', 'Java', 'HTML', 'CSS', 'MATLAB', 'Verilog'],
+    skills: ['C#', 'TypeScript', 'JavaScript', 'Python', 'SQL', 'C++', 'Java', 'HTML', 'CSS / SCSS'],
   },
   {
     id: 'frameworks',
-    label: 'Frameworks',
-    skills: ['React.js', 'Next.js', 'Node.js', 'FastAPI', 'Theme UI'],
+    label: 'Frameworks & APIs',
+    skills: ['.NET', 'React', 'Next.js', 'Node.js', 'REST', 'GraphQL', 'FastAPI'],
   },
   {
-    id: 'tools',
-    label: 'Tools & Cloud',
-    skills: ['Git', 'Azure DevOps', 'GitHub Actions', 'Azure Pipelines', 'Azure Function Apps', 'Google Cloud Platform', 'Firebase', 'MongoDB', 'Vercel'],
+    id: 'ai',
+    label: 'AI',
+    skills: ['AI agents', 'Azure AI Foundry', 'Anthropic API', 'AI coding agents', 'Prompt & workflow design', 'Human-in-the-loop review'],
+  },
+  {
+    id: 'testing',
+    label: 'Testing',
+    skills: ['xUnit', 'Jest', 'Playwright', 'GrowthBook A/B testing', 'Core Web Vitals'],
+  },
+  {
+    id: 'cloud',
+    label: 'Cloud & Data',
+    skills: [
+      'Azure App Service',
+      'Azure Functions',
+      'Logic Apps',
+      'Azure Storage & Queues',
+      'Azure Containers',
+      'Application Insights',
+      'Azure DevOps CI/CD',
+      'SQL Server',
+      'MongoDB',
+      'Cloudflare',
+      'Vercel',
+      'Git',
+    ],
+  },
+  {
+    id: 'platforms',
+    label: 'Platforms',
+    skills: ['Talon.One', 'FusionAuth', 'Okta', 'SendGrid'],
   },
 ]
 
@@ -29,7 +57,7 @@ export function Skills() {
         </div>
 
         <Tabs defaultValue="languages">
-          <TabsList className="bg-muted/50 border border-border mb-10 h-auto p-1 gap-1">
+          <TabsList className="bg-muted/50 border border-border mb-10 h-auto p-1 gap-1 flex-wrap justify-start">
             {skillGroups.map((group) => (
               <TabsTrigger
                 key={group.id}

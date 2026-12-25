@@ -37,7 +37,7 @@ export function Hero() {
 
             <div className="space-y-1">
               <p className="text-muted-foreground text-base font-medium">
-                Software Engineer I · Little Caesar's
+                Software Engineer II · Little Caesars
               </p>
               <p className="text-muted-foreground/70 text-sm">
                 MS Computer Science · Johns Hopkins University
@@ -45,11 +45,12 @@ export function Hero() {
             </div>
 
             <p className="text-muted-foreground/80 text-sm leading-relaxed max-w-md">
-              I love shipping fast on problems that don't have an answer yet.
-              The most satisfying work is the kind where you have to figure out
-              the right approach before you write the first line — then move
-              quickly once you do. Every day I'm solving something new, and
-              that's exactly how I like it.
+              I love shipping fast on problems that don't have an answer yet —
+              figuring out the right approach before the first line, then moving
+              quickly once I do. Lately that means putting AI to work inside my
+              team: an agent that triages production logs every morning, and a
+              pipeline that turns marketing requests into scoped, reviewable
+              work.
             </p>
 
             <TooltipProvider delayDuration={200}>
@@ -135,10 +136,10 @@ export function Hero() {
         </div>
 
         <div className="mt-20 flex flex-wrap gap-x-8 gap-y-3 border-t border-border pt-8 text-xs text-muted-foreground/60">
+          <span><span className="text-foreground font-medium">3+</span> years production engineering</span>
+          <span><span className="text-foreground font-medium">~10M</span> loyalty members on a system I rebuilt</span>
+          <span><span className="text-foreground font-medium">25%</span> purchase-rate lift from A/B tests</span>
           <span><span className="text-foreground font-medium">4.0</span> GPA · MSU Computer Engineering</span>
-          <span><span className="text-foreground font-medium">2+</span> years production engineering</span>
-          <span><span className="text-foreground font-medium">MS CS</span> · Johns Hopkins University</span>
-          <span><span className="text-foreground font-medium">500k+</span> lines touched in production</span>
         </div>
       </div>
     </section>
